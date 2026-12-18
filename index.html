@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jenga Kweli build verification</title>
-<meta name="claude:search" content="A clean white website and working prototype for a service that helps people abroad build homes in Kenya without being cheated. Visitors read how stage-by-stage site verification and direct supplier payments work, try an interactive project dashboard that builds a house drawing as stages are verified, check a materials quote against reference prices, pay family rent and school fees directly to verified landlords, and join a waitlist. Similar to a construction escrow or remote project-monitoring startup landing page.">
+<title>Jenga Kweli white edition</title>
+<meta name="claude:search" content="A minimal all-white luxury-styled version of a website and working prototype for a service that helps people abroad build homes in Kenya without being cheated. Visitors read how stage-by-stage site verification and direct supplier payments work, try an interactive project dashboard that builds a house drawing as stages are verified, check a materials quote against reference prices, pay family rent and school fees directly to verified landlords, and join a waitlist. Similar to a construction escrow or remote project-monitoring startup landing page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;600;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1113);--ink:light-dark(#121417,#eef0f2);--mute:light-dark(#5b6168,#a3a9b0);--line:light-dark(#e4e6e9,#262a2f);--soft:light-dark(#f5f6f7,#171a1d);--red:light-dark(#b8241c,#ef5a4f);--redsoft:light-dark(#fbeceb,#2a1514);--ok:light-dark(#1d6b45,#5fc792)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -331,6 +331,65 @@ footer a{text-decoration:none}
 </style>
 <footer><a class="logo" href="#top" style="font-size:18px;color:var(--ink)">Jenga Kweli</a><span>Verified construction for Kenyans building from abroad.</span><span>© 2026 Jenga Kweli · Prototype</span></footer>
 
+<style>
+/* White edition overrides */
+:root,:root[data-theme=dark],:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#0a0a0a;--mute:#6f6f6f;--line:#e6e6e6;--soft:#f6f6f6;--red:#0a0a0a;--redsoft:#f6f6f6;--ok:#0a0a0a}
+body{font-family:Inter,system-ui,sans-serif;font-size:15px;letter-spacing:.005em}
+h1,h2,h3,.logo,.stat b,.plan .p,.budget b{font-family:"Inter Tight",Inter,sans-serif}
+h1,h2{font-weight:300;letter-spacing:-.025em}
+.hero h1{font-size:clamp(38px,5.4vw,64px);line-height:1.02}
+h2{font-size:clamp(30px,3.8vw,46px)}
+h3{font-weight:500;font-size:17px}
+.lede{font-size:17px;color:#5c5c5c}
+.card,.step,.plan,.bill,.stages li,.budget div,.ev,.hc-feed div,input,select,.sum,.modal .card,#jDone,.step .ic,.dot,.pill{border-radius:0!important;box-shadow:none!important}
+.card{border:1px solid var(--line)}
+.btn{border-radius:0;min-height:50px;padding:0 28px;font:500 12px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.btn.ghost{border-color:var(--ink)}
+nav{background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+nav .wrap{height:76px}
+.logo{font-weight:500;font-size:15px;letter-spacing:.32em;text-transform:uppercase}
+.logo svg{display:none}
+nav ul a{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink)}
+nav ul a:hover{opacity:.55}
+nav .btn{min-height:40px;padding:0 18px;font-size:11px}
+.pill{background:transparent!important;color:var(--ink)!important;border:1px solid var(--ink);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:5px 10px}
+.pill.ok{background:var(--ink)!important;color:#fff!important}
+.trust{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink)}
+.trust i{width:4px;height:4px}
+.heroCard{border:0;background:var(--soft);padding:clamp(18px,3vw,36px)}
+#heroHouse,#demoHouse,.ph2 svg{--red:#b8241c;--ok:#2f7a4f;--soft:#e9f1f7;--line:#dfe6dc;--mute:#7a7f86}
+.hc-feed div{background:#fff}
+.note{font-size:12px;letter-spacing:.02em}
+.problem{background:var(--soft);color:var(--ink)}
+.problem .lede,.stories p,.stat span{color:#4a4a4a}
+.stat{border-top:1px solid #d9d9d9}
+.stat b{color:var(--ink);font-weight:300;font-size:clamp(40px,5vw,60px)}
+.stat small,.problem .note{color:var(--mute)!important;opacity:1!important}
+.stories p{border-left:1px solid var(--ink)}
+.step{border:0;border-top:1px solid var(--ink);padding:24px 0 0;background:transparent}
+.step .ic{background:transparent;width:auto;height:auto;justify-content:start;margin-bottom:22px}
+.demo{background:var(--soft)}
+.stages li.cur{background:#fff;border-color:var(--ink)}
+.done .dot,.cur .dot{background:var(--ink)}
+.bar{height:2px;border-radius:0}
+.bar i{background:var(--ink)}
+.flag{color:#a3261c}.fine{color:var(--ink)}
+.bill.warn{border-color:#a3261c;background:#fff}
+.plan.hi{border:1px solid var(--ink);outline:1px solid var(--ink)}
+.plan .p{font-weight:300}
+summary{font-family:"Inter Tight",sans-serif;font-weight:400;font-size:19px}
+summary::after{color:var(--ink);font-weight:300}
+th{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase}
+label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500}
+.join{background:#0a0a0a;color:#fff}
+.join .lede{color:#bdbdbd}
+#jForm label{color:#fff}
+#jForm input,#jForm select{background:#0a0a0a;border-color:#3a3a3a;color:#fff}
+.join .btn{background:#fff;border-color:#fff;color:#0a0a0a}
+#jDone{background:#141414}
+footer{font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+footer .logo{font-size:13px}
+</style>
 <script>
 {
 const $=id=>document.getElementById(id);
